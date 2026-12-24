@@ -44,7 +44,9 @@ window.matchMedia("(max-width: 1080px)").addEventListener("change", () => {
   setMenuOpen(false);
 });
 
-function updateNavigation() {
+let hashUpdateTimer;
+
+function updateNavigation(event) {
   if (window.scrollY > 50) {
     header.classList.add("scrolled");
     scrollTop.classList.add("visible");
@@ -72,6 +74,19 @@ function updateNavigation() {
       link.removeAttribute("aria-current");
     }
   });
+
+  // Preserve incoming deep links and skip sections passed during smooth scrolling.
+  if (!event) return;
+  clearTimeout(hashUpdateTimer);
+  const previousHash = location.hash;
+  const nextHash = "#" + current;
+  if (previousHash === nextHash || (!previousHash && current === "home")) return;
+
+  hashUpdateTimer = setTimeout(() => {
+    if (location.hash === previousHash) {
+      history.replaceState(history.state, "", nextHash);
+    }
+  }, 120);
 }
 
 window.addEventListener("scroll", updateNavigation, { passive: true });

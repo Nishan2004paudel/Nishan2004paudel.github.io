@@ -966,8 +966,13 @@ header.scrolled {
 
 .scroll-top:hover {
   color: var(--color-white);
-  background-color: var(--color-primary-dark);
-  transform: translateY(-3px);
+}
+
+@media (hover: hover) {
+  .scroll-top:hover {
+    background-color: var(--color-primary-dark);
+    transform: translateY(-3px);
+  }
 }
 
 /*---------------------
@@ -1233,11 +1238,23 @@ header.scrolled {
   }
 
   .scroll-top {
-    /* Keep the control in the header, clear of narrow text columns. */
-    top: 9px;
-    bottom: auto;
-    right: 72px;
-    z-index: 101;
+    right: calc(var(--spacing-sm) + env(safe-area-inset-right, 0px));
+    bottom: calc(var(--spacing-md) + env(safe-area-inset-bottom, 0px));
+    width: 32px;
+    height: 32px;
+  }
+
+  /* Keep the touch target larger than the visible circle. */
+  .scroll-top::before {
+    content: "";
+    position: absolute;
+    inset: -6px;
+    border-radius: 50%;
+  }
+
+  .scroll-top ion-icon {
+    width: 1rem;
+    height: 1rem;
   }
 
   body:has(.nav-menu.active) .scroll-top {
