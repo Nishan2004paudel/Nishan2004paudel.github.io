@@ -24,14 +24,16 @@
     />
     <meta property="og:url" content="https://paudelnishan.com.np/" />
     <meta property="og:image" content="https://paudelnishan.com.np/1747461349377.jpg" />
+    <meta property="og:image:alt" content="Portrait of Nishan Paudel" />
     <meta property="og:site_name" content="Nishan Paudel" />
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="Nishan Paudel | Software Engineer | .NET Developer" />
     <meta
       name="twitter:description"
       content="Software Engineer and .NET Developer portfolio for Nishan Paudel."
     />
     <meta name="twitter:image" content="https://paudelnishan.com.np/1747461349377.jpg" />
+    <meta name="twitter:image:alt" content="Portrait of Nishan Paudel" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
@@ -40,7 +42,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap"
       rel="stylesheet"
     />
     <script
@@ -59,16 +61,25 @@
           <a href="#home" class="logo">
             <span>Nishan</span>
           </a>
-          <div class="menu-toggle" id="menu-toggle">
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-label="Toggle navigation"
+            aria-controls="nav-menu"
+            aria-expanded="false"
+          >
             <span></span>
             <span></span>
             <span></span>
-          </div>
+          </button>
           <ul class="nav-menu" id="nav-menu">
-            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#home" class="nav-link active" aria-current="location">Home</a></li>
             <li><a href="#about" class="nav-link">About</a></li>
-            <li><a href="#skills" class="nav-link">Skills</a></li>
             <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#certifications" class="nav-link">Certifications</a></li>
             <li><a href="#projects" class="nav-link">Projects</a></li>
             <li><a href="#research" class="nav-link">Research</a></li>
             <li><a href="#contact" class="nav-link">Contact</a></li>
@@ -95,7 +106,7 @@
               </div>
             </div>
             <div class="hero-image animate-fade-in">
-              <img src="1747461349377.jpg" alt="Nishan Paudel" />
+              <img src="1747461349377.jpg" alt="Nishan Paudel" width="360" height="420" />
               <div class="hero-image-caption">
                 "Turning ideas into reality, one line of code at a time."
               </div>
@@ -170,107 +181,8 @@
         </div>
       </section>
 
-      <!-- Skills Section -->
-      <section id="skills" class="section section-alt">
-        <div class="container">
-          <div class="section-header">
-            <h2 class="section-title">Skills</h2>
-            <div class="section-subtitle">My Technical Level</div>
-          </div>
-          <div class="skills-container">
-            <div class="skills-category">
-              <h3 class="skills-category-title">Programming Languages</h3>
-              <div class="tech-grid">
-                <div class="tech-item">
-                  <img
-                    src="https://cdn.simpleicons.org/c"
-                    alt="C logo"
-                    class="tech-logo"
-                  />
-                  
-                </div>
-                <div class="tech-item">
-                  <img
-                    src="https://cdn.simpleicons.org/javascript"
-                    alt="JavaScript logo"
-                    class="tech-logo"
-                  />
-                 
-                </div>
-                <div class="tech-item">
-                  <img
-                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg"
-                    alt="C# logo"
-                    class="tech-logo"
-                  />
-                  
-                </div>
-                <div class="tech-item">
-                  <img
-                    src="https://cdn.simpleicons.org/cplusplus"
-                    alt="C++ logo"
-                    class="tech-logo"
-                  />
-                 
-                </div>
-                <div class="tech-item">
-                  <img
-                    src="https://cdn.simpleicons.org/python"
-                    alt="Python logo"
-                    class="tech-logo"
-                  />
-                  
-                </div>
-              </div>
-            </div>
-
-            <div class="skills-category">
-              <h3 class="skills-category-title">Technologies & Tools</h3>
-              <div class="tech-grid">
-                <div class="tech-item">
-                  <ion-icon name="logo-html5"></ion-icon>
-                  <h4>HTML</h4>
-                </div>
-                <div class="tech-item">
-                  <ion-icon name="logo-css3"></ion-icon>
-                  <h4>CSS</h4>
-                </div>
-                <div class="tech-item">
-                  <img
-                    src="https://dotnet.microsoft.com/favicon.ico"
-                    alt=".NET Framework logo"
-                    class="tech-logo"
-                  />
-                  <h4>.NET Framework</h4>
-                </div>
-                <div class="tech-item">
-                  <ion-icon name="server-outline"></ion-icon>
-                  <h4>Entity Framework</h4>
-                </div>
-                <div class="tech-item">
-                  <img
-                    src="https://www.svgrepo.com/show/331760/sql-database-generic.svg"
-                    alt="SQL logo"
-                    class="tech-logo"
-                  />
-                  <h4>SQL</h4>
-                </div>
-                <div class="tech-item">
-                  <ion-icon name="logo-github"></ion-icon>
-                  <h4>Git & GitHub</h4>
-                </div>
-                <div class="tech-item">
-                  <ion-icon name="terminal-outline"></ion-icon>
-                  <h4>Command Line</h4>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <!-- Experience Section -->
-      <section id="experience" class="section">
+      <section id="experience" class="section section-alt">
         <div class="container">
           <div class="section-header">
             <h2 class="section-title">Experience</h2>
@@ -279,11 +191,11 @@
 
           <div class="tabs">
             <div class="tabs-header">
-              <button class="tab-btn active" data-target="experience-tab">
-                Experience
+              <button class="tab-btn active" aria-pressed="true" aria-controls="experience-tab">
+                Professional
               </button>
-              <button class="tab-btn" data-target="education-tab">
-                Education
+              <button class="tab-btn" aria-pressed="false" aria-controls="community-tab">
+                Leadership &amp; Volunteering
               </button>
             </div>
 
@@ -292,94 +204,265 @@
                 <div class="timeline">
                   <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">2026</div>
+                    <div class="timeline-date">September 2026 – Present</div>
                     <div class="timeline-content">
                       <h3>.NET Developer Trainee</h3>
                       <p>Percoid IT Solutions Pvt. Ltd.</p>
-                      <p class="internship-duration">Ongoing</p>
+                      <p>Lalitpur, Nepal</p>
+                      <ul>
+                        <li>Help design, develop, and maintain RESTful APIs using C# and ASP.NET Core.</li>
+                        <li>Support day-to-day operations and ongoing maintenance of Equinox, an advertising management system.</li>
+                      </ul>
                     </div>
                   </div>
 
                   <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">2026</div>
+                    <div class="timeline-date">June 2026 – August 2026</div>
                     <div class="timeline-content">
                       <h3>.NET Developer Intern</h3>
                       <p>Percoid IT Solutions Pvt. Ltd.</p>
-                      <p class="internship-duration">3 Months Internship</p>
+                      <p>Lalitpur, Nepal</p>
+                      <ul>
+                        <li>Learned to build RESTful APIs for CRUD operations in C# and ASP.NET Core, applying software design principles and API security practices.</li>
+                      </ul>
                     </div>
                   </div>
 
                   <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">2025 - 2026</div>
-                    <div class="timeline-content">
-                      <h3>Academic Coordinator</h3>
-                      <p>Hult Prize at NCIT</p>
+                    <div class="timeline-date">
+                      <time datetime="2025-11">November 2025</time> –
+                      <time datetime="2026-02">February 2026</time> <span>· 4 months</span>
                     </div>
-                  </div>
-
-                  <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-date">2024 - 2025</div>
                     <div class="timeline-content">
-                      <h3>International Service Chair</h3>
-                      <p>Rotaract Club of Bhaktapur</p>
-                    </div>
-                  </div>
-
-                  <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-date">2023 - Present</div>
-                    <div class="timeline-content">
-                      <h3>General Member</h3>
-                      <p>Rotaract Club of Bhaktapur</p>
-                    </div>
-                  </div>
-
-                  <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-date">2021 - 2022</div>
-                    <div class="timeline-content">
-                      <h3>Science Tutor (Volunteer)</h3>
-                      <p>Shree Sanjay Sai Vidhya Mandir</p>
+                      <h3>Know Your Candidate</h3>
+                      <p>Freelance · Remote</p>
+                      <p>Bhaktapur District, Nepal</p>
+                      <ul>
+                        <li>Architected and deployed a PHP and MariaDB web portal that managed over 3,000 candidate profiles.</li>
+                        <li>Optimized the portal to handle hundreds of daily users during peak traffic periods.</li>
+                        <li>Achieved a 40.7% Google Search click-through rate (CTR) and an average search position of 3.6 through SEO and frontend performance improvements.</li>
+                      </ul>
+                      <p><strong>Technologies</strong> · PHP, MariaDB, SEO, Web Development</p>
                     </div>
                   </div>
                 </div>
               </div>
 
-              <div class="tab-pane" id="education-tab">
+              <div class="tab-pane" id="community-tab">
                 <div class="timeline">
                   <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">2022 - 2026</div>
+                    <div class="timeline-date">October 2022 – Present</div>
                     <div class="timeline-content">
-                      <h3>Bachelor of Engineering in Software Engineering</h3>
-                      <p>Nepal College of Information Technology (NCIT)</p>
+                      <h3>General Member</h3>
+                      <p>Rotaract Club of Bhaktapur</p>
+                      <p>Bhaktapur, Nepal</p>
+                      <ul>
+                        <li>Organize club events, support the Board of Directors, and collaborate with other members on community projects.</li>
+                      </ul>
                     </div>
                   </div>
 
                   <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">2020 - 2022</div>
+                    <div class="timeline-date">July 2024 – June 2025</div>
                     <div class="timeline-content">
-                      <h3>+2 in Science</h3>
-                      <p>Khwopa Secondary School</p>
+                      <h3>International Service Chair</h3>
+                      <p>Rotaract Club of Bhaktapur</p>
+                      <p>Bhaktapur, Nepal</p>
+                      <ul>
+                        <li>Coordinated 12 international projects with Rotaract clubs in Lebanon, India, Bangladesh, Egypt, Portugal, Armenia, France, the UK, and other countries.</li>
+                        <li>Organized the first joint board meetings with three partner clubs. Negotiated and signed a one-year Sister Club Agreement with the Rotaract Club of Resilience in India.</li>
+                        <li>Coordinated two global social media campaigns with nine clubs each. The first marked the International Day of Peace in September 2024. The second brought together about 50 Rotaractors for World Rotaract Week in March 2025. Both campaigns featured shared reels compiled from members’ videos.</li>
+                      </ul>
                     </div>
                   </div>
 
                   <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">2009 - 2020</div>
+                    <div class="timeline-date">November 2024 – April 2025</div>
                     <div class="timeline-content">
-                      <h3>Schooling</h3>
-                      <p>Shree Sanjay Sai Vidhya Mandir</p>
+                      <h3>Academic Coordinator</h3>
+                      <p>Hult Prize at Nepal College of Information Technology (NCIT), Pokhara University</p>
+                      <p>Lalitpur, Nepal</p>
+                      <ul>
+                        <li>Coordinated academic activities and helped plan and run Hult Prize initiatives at NCIT.</li>
+                        <li>Received the <strong>Best Coordinator</strong> award for performance, dedication, and contributions to the organizing team.</li>
+                      </ul>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Skills</h2>
+            <div class="section-subtitle">Technical &amp; Professional Skills</div>
+          </div>
+          <div class="skills-container">
+            <div class="skills-category">
+              <h3 class="skills-category-title">Programming Languages</h3>
+              <ul class="skills-list">
+                <li>C</li>
+                <li>Java</li>
+                <li>C#</li>
+                <li>Python</li>
+              </ul>
+            </div>
+            <div class="skills-category">
+              <h3 class="skills-category-title">Backend Development</h3>
+              <ul class="skills-list">
+                <li>ASP.NET Core</li>
+                <li>RESTful APIs</li>
+                <li>CRUD Operations</li>
+              </ul>
+            </div>
+            <div class="skills-category">
+              <h3 class="skills-category-title">Databases &amp; Data Access</h3>
+              <ul class="skills-list">
+                <li>Microsoft SQL Server</li>
+                <li>PostgreSQL</li>
+                <li>Dapper</li>
+                <li>Database Design</li>
+              </ul>
+            </div>
+            <div class="skills-category">
+              <h3 class="skills-category-title">Software Engineering</h3>
+              <ul class="skills-list">
+                <li>Layered Architecture</li>
+                <li>Dependency Injection</li>
+                <li>API Integration</li>
+                <li>Version Control</li>
+              </ul>
+            </div>
+            <div class="skills-category">
+              <h3 class="skills-category-title">AI/ML &amp; Data Analysis Tools</h3>
+              <ul class="skills-list">
+                <li>NumPy</li>
+                <li>Pandas</li>
+                <li>Scikit-learn</li>
+                <li>TensorFlow</li>
+                <li>PyTorch</li>
+                <li>Matplotlib</li>
+                <li>Jupyter Notebook</li>
+                <li>Google Colab</li>
+              </ul>
+            </div>
+            <div class="skills-category">
+              <h3 class="skills-category-title">Interpersonal &amp; Professional Skills</h3>
+              <ul class="skills-list">
+                <li>Leadership</li>
+                <li>Team Coordination</li>
+                <li>Communication</li>
+                <li>Collaboration</li>
+                <li>Problem-Solving</li>
+                <li>Critical Thinking</li>
+                <li>Time Management</li>
+                <li>Adaptability</li>
+                <li>Event Coordination</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section id="education" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Education</h2>
+          </div>
+          <div class="education-content">
+            <div>
+              <p class="timeline-date">
+                <time datetime="2022-09">September 2022</time> –
+                <time datetime="2026-08">August 2026</time>
+              </p>
+              <p>Lalitpur, Nepal</p>
+            </div>
+            <div>
+              <h3>Bachelor of Software Engineering</h3>
+              <p>Nepal College of Information Technology (NCIT), Pokhara University</p>
+              <p>
+                Graduated with a <strong>3.91 CGPA</strong>. Coursework covered
+                programming, software development, AI/ML, cybersecurity, and
+                database management.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications Section -->
+      <section id="certifications" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Certifications</h2>
+          </div>
+          <ul class="certifications-list">
+            <li>
+              <h3>
+                <a href="https://www.freecodecamp.org/certification/paudelnishan/foundational-c-sharp-with-microsoft" target="_blank" rel="noopener">
+                  Foundational C# with Microsoft
+                  <ion-icon name="open-outline" aria-hidden="true"></ion-icon>
+                </a>
+              </h3>
+              <p>freeCodeCamp · <time datetime="2026-04-21">April 21, 2026</time></p>
+            </li>
+            <li>
+              <h3>
+                <a href="https://www.datacamp.com/certificate/DAA0010597330529" target="_blank" rel="noopener">
+                  Data Analyst Associate
+                  <ion-icon name="open-outline" aria-hidden="true"></ion-icon>
+                </a>
+              </h3>
+              <p>DataCamp · <time datetime="2025-12">December 2025</time></p>
+            </li>
+            <li>
+              <h3>
+                <a href="https://www.credly.com/badges/4402395f-d462-42d7-9886-80abb71e4084/linked_in_profile" target="_blank" rel="noopener">
+                  Introduction to Cybersecurity
+                  <ion-icon name="open-outline" aria-hidden="true"></ion-icon>
+                </a>
+              </h3>
+              <p>Cisco · <time datetime="2025-10-27">October 27, 2025</time></p>
+            </li>
+            <li>
+              <h3>
+                <a href="https://www.freecodecamp.org/certification/paudelnishan/javascript-algorithms-and-data-structures-v8" target="_blank" rel="noopener">
+                  JavaScript Algorithms and Data Structures
+                  <ion-icon name="open-outline" aria-hidden="true"></ion-icon>
+                </a>
+              </h3>
+              <p>freeCodeCamp · <time datetime="2025-10-19">October 19, 2025</time></p>
+            </li>
+            <li>
+              <h3>
+                <a href="https://badges.parchment.com/public/assertions/CB_SNwNRTcGu1wNA9gxP8A" target="_blank" rel="noopener">
+                  Postman API Fundamentals Student Expert
+                  <ion-icon name="open-outline" aria-hidden="true"></ion-icon>
+                </a>
+              </h3>
+              <p>Postman · <time datetime="2025-06-29">June 29, 2025</time></p>
+            </li>
+            <li>
+              <h3>
+                <a href="https://www.freecodecamp.org/certification/paudelnishan/responsive-web-design" target="_blank" rel="noopener">
+                  Responsive Web Design
+                  <ion-icon name="open-outline" aria-hidden="true"></ion-icon>
+                </a>
+              </h3>
+              <p>freeCodeCamp · <time datetime="2025-06-20">June 20, 2025</time></p>
+            </li>
+          </ul>
         </div>
       </section>
 
@@ -395,8 +478,41 @@
             <div class="project-card">
               <div class="project-img">
                 <img
+                  src="https://images.pexels.com/photos/4968668/pexels-photo-4968668.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+                  alt="Hands counting banknotes"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-info">
+                <h3>Hisab Kitab</h3>
+                <p>.NET · C# · Dapper · Angular</p>
+                <p class="project-description">
+                  Hisab Kitab is a full-stack personal expense tracking
+                  application designed to help users manage their expenses,
+                  categories, budgets, and personal financial activities. The
+                  system consists of an ASP.NET Core Web API backend and an
+                  Angular frontend.
+                </p>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/Nishan2004paudel/ExpenseTrackingSystem.git"
+                    class="btn btn-sm"
+                    aria-label="Code for Hisab Kitab on GitHub"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    <ion-icon name="logo-github"></ion-icon> Code
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="project-img">
+                <img
                   src="https://images.pexels.com/photos/6804581/pexels-photo-6804581.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
-                  alt="Cricket Prediction System"
+                  alt="Code on a monitor beside a desktop computer"
+                  loading="lazy"
                 />
               </div>
               <div class="project-info">
@@ -412,6 +528,7 @@
                   <a
                     href="https://github.com/Nishan2004paudel/HundredPredictionSystem"
                     class="btn btn-sm"
+                    aria-label="Code for Hundred Prediction System on GitHub"
                     target="_blank"
                     rel="noopener"
                   >
@@ -432,24 +549,25 @@
             <div class="project-card">
               <div class="project-img">
                 <img
-                  src="https://images.pexels.com/photos/4968668/pexels-photo-4968668.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
-                  alt="Hisab Kitab"
+                  src="https://images.pexels.com/photos/5306450/pexels-photo-5306450.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1260&amp;h=750&amp;dpr=1"
+                  alt="Students studying together with a laptop and notes"
+                  loading="lazy"
                 />
               </div>
               <div class="project-info">
-                <h3>Hisab Kitab</h3>
-                <p>.NET · C# · Dapper · Angular</p>
+                <h3>AcadNet · Academic Project</h3>
+                <p>React · TypeScript · Node.js · Express.js · Sequelize · PostgreSQL</p>
                 <p class="project-description">
-                  Hisab Kitab is a full-stack personal expense tracking
-                  application designed to help users manage their expenses,
-                  categories, budgets, and personal financial activities. The
-                  system consists of an ASP.NET Core Web API backend and an
-                  Angular frontend. 
+                  AcadNet lets students create public or private study groups
+                  around a course syllabus. Members can share notes by topic
+                  and ask questions in threaded discussions. Group admins
+                  review uploads and moderate conversations.
                 </p>
                 <div class="project-links">
                   <a
-                    href="https://github.com/Nishan2004paudel/ExpenseTrackingSystem.git"
+                    href="https://github.com/Nishan2004paudel/AcadNet"
                     class="btn btn-sm"
+                    aria-label="Code for AcadNet on GitHub"
                     target="_blank"
                     rel="noopener"
                   >
@@ -484,6 +602,7 @@
                 <div class="research-buttons">
                   <a
                     href="d13Pg57-63-s75-WeatherWave__A_Machine_Learning_Integrated_Web_Application_for_Localized_Weather_Forecasting_in_Nepal.pdf"
+                    aria-label="Read WeatherWave (PDF)"
                     target="_blank"
                     class="btn btn-sm btn-outline"
                   >
@@ -491,6 +610,7 @@
                   </a>
                   <a
                     href="d13Pg57-63-s75-WeatherWave__A_Machine_Learning_Integrated_Web_Application_for_Localized_Weather_Forecasting_in_Nepal.pdf"
+                    aria-label="Download WeatherWave (PDF)"
                     download
                     class="btn btn-sm btn-primary"
                   >
@@ -513,6 +633,7 @@
                 <div class="research-buttons">
                   <a
                     href="d20Pg108-114-s68-Analyzing_Behavior_Of_Agricultural_Commodities_In_Kalimati_Tarkari_Market_Using_Machine_Learning_Techniques_Along_With_Prediction_Strategies_Updated.pdf"
+                    aria-label="Read agricultural commodities research (PDF)"
                     target="_blank"
                     class="btn btn-sm btn-outline"
                   >
@@ -520,6 +641,7 @@
                   </a>
                   <a
                     href="d20Pg108-114-s68-Analyzing_Behavior_Of_Agricultural_Commodities_In_Kalimati_Tarkari_Market_Using_Machine_Learning_Techniques_Along_With_Prediction_Strategies_Updated.pdf"
+                    aria-label="Download agricultural commodities research (PDF)"
                     download
                     class="btn btn-sm btn-primary"
                   >
@@ -542,6 +664,7 @@
                 <div class="research-buttons">
                   <a
                     href="d30Pg177-183-s69-Evaluating_The_Efficiency_of_Machine_Learning_Techniques_In_Predicting_the_Results_of_The_Hundred_Cricket__Tournament_Matches.pdf"
+                    aria-label="Read The Hundred cricket research (PDF)"
                     target="_blank"
                     class="btn btn-sm btn-outline"
                   >
@@ -549,6 +672,7 @@
                   </a>
                   <a
                     href="d30Pg177-183-s69-Evaluating_The_Efficiency_of_Machine_Learning_Techniques_In_Predicting_the_Results_of_The_Hundred_Cricket__Tournament_Matches.pdf"
+                    aria-label="Download The Hundred cricket research (PDF)"
                     download
                     class="btn btn-sm btn-primary"
                   >
@@ -635,6 +759,7 @@
                     type="email"
                     id="email"
                     name="email"
+                    aria-describedby="email-error"
                     placeholder="Your email"
                     required
                   />
@@ -666,63 +791,8 @@
                 <button type="submit" class="btn btn-primary btn-block">
                   <ion-icon name="paper-plane-outline"></ion-icon> Send Message
                 </button>
-                <div id="thank-you-message">
-                  Thank you for contacting me! I will get back to you soon.
-                </div>
+                <div id="form-status" role="status"></div>
               </form>
-              <script>
-                document
-                  .getElementById("contact-form")
-                  .addEventListener("submit", function (e) {
-                    e.preventDefault();
-                    var form = this;
-                    var thankYou = document.getElementById("thank-you-message");
-                    var formData = new FormData(form);
-                    fetch(form.action, {
-                      method: "POST",
-                      body: formData,
-                      headers: { Accept: "application/json" },
-                    })
-                      .then(function (response) {
-                        if (response.ok) {
-                          form.reset();
-                          thankYou.style.display = "block";
-                        } else {
-                          response.json().then(function (data) {
-                            thankYou.style.display = "block";
-                            thankYou.style.color = "red";
-                            thankYou.textContent =
-                              data.error ||
-                              "Oops! There was a problem submitting your form.";
-                          });
-                        }
-                      })
-                      .catch(function () {
-                        thankYou.style.display = "block";
-                        thankYou.style.color = "red";
-                        thankYou.textContent =
-                          "Oops! There was a problem submitting your form.";
-                      });
-                  });
-
-                // Custom email validation message
-                var emailInput = document.getElementById("email");
-                var emailError = document.getElementById("email-error");
-                if (emailInput && emailError) {
-                  emailInput.addEventListener("invalid", function (e) {
-                    e.preventDefault();
-                    if (emailInput.validity.valueMissing) {
-                      emailError.textContent = "Email is required.";
-                    } else {
-                      emailError.textContent =
-                        "Please enter a valid email address.";
-                    }
-                  });
-                  emailInput.addEventListener("input", function () {
-                    emailError.textContent = "";
-                  });
-                }
-              </script>
             </div>
           </div>
         </div>
@@ -741,9 +811,12 @@
             <ul>
               <li><a href="#home">Home</a></li>
               <li><a href="#about">About</a></li>
-              <li><a href="#skills">Skills</a></li>
               <li><a href="#experience">Experience</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#education">Education</a></li>
+              <li><a href="#certifications">Certifications</a></li>
               <li><a href="#projects">Projects</a></li>
+              <li><a href="#research">Research</a></li>
               <li><a href="#contact">Contact</a></li>
             </ul>
           </div>
@@ -777,11 +850,10 @@
           <p>&copy; 2025 Nishan Paudel. All rights reserved.</p>
         </div>
       </div>
+      <a href="#home" class="scroll-top" id="scroll-top" title="Back to top">
+        <ion-icon name="arrow-up-outline"></ion-icon>
+      </a>
     </footer>
-
-    <a href="#home" class="scroll-top" id="scroll-top" title="Back to top">
-      <ion-icon name="arrow-up-outline"></ion-icon>
-    </a>
 
     <script type="application/ld+json">
       {
